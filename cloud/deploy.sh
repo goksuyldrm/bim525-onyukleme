@@ -77,7 +77,7 @@ echo "Sınama:"
 curl -s "${URL}?method=M1&next_id=s02"; echo
 curl -s -o /dev/null -w "S3 Range isteği: HTTP %{http_code} (206 olmalı)\n" -H "Range: bytes=0-99" "${BASE}/audio/s01.mp3"
 echo
-echo "=== Bu üç satırı Claude'a gönderin ==="
+echo "=== Olcum icin gereken adresler ==="
 echo "PAGE=${BASE}/web/player.html"
 echo "LAMBDA_URL=${URL}"
 echo "BUCKET_URL=${BASE}/audio"
