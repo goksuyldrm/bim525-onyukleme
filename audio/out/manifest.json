@@ -1,0 +1,142 @@
+[
+ {
+  "id": "s01",
+  "file": "s01.mp3",
+  "duration_ms": 195333,
+  "bytes": 4689546,
+  "kbps": 192
+ },
+ {
+  "id": "s02",
+  "file": "s02.mp3",
+  "duration_ms": 146864,
+  "bytes": 3526574,
+  "kbps": 192
+ },
+ {
+  "id": "s03",
+  "file": "s03.mp3",
+  "duration_ms": 121160,
+  "bytes": 2909666,
+  "kbps": 192
+ },
+ {
+  "id": "s04",
+  "file": "s04.mp3",
+  "duration_ms": 143375,
+  "bytes": 3442564,
+  "kbps": 192
+ },
+ {
+  "id": "s05",
+  "file": "s05.mp3",
+  "duration_ms": 111986,
+  "bytes": 2688984,
+  "kbps": 192
+ },
+ {
+  "id": "s06",
+  "file": "s06.mp3",
+  "duration_ms": 275896,
+  "bytes": 6623025,
+  "kbps": 192
+ },
+ {
+  "id": "s07",
+  "file": "s07.mp3",
+  "duration_ms": 159640,
+  "bytes": 3833147,
+  "kbps": 192
+ },
+ {
+  "id": "s08",
+  "file": "s08.mp3",
+  "duration_ms": 239426,
+  "bytes": 5747818,
+  "kbps": 192
+ },
+ {
+  "id": "s09",
+  "file": "s09.mp3",
+  "duration_ms": 196800,
+  "bytes": 4724654,
+  "kbps": 192
+ },
+ {
+  "id": "s10",
+  "file": "s10.mp3",
+  "duration_ms": 90773,
+  "bytes": 2179910,
+  "kbps": 192
+ },
+ {
+  "id": "s11",
+  "file": "s11.mp3",
+  "duration_ms": 170880,
+  "bytes": 4102731,
+  "kbps": 192
+ },
+ {
+  "id": "s12",
+  "file": "s12.mp3",
+  "duration_ms": 161693,
+  "bytes": 3882049,
+  "kbps": 192
+ },
+ {
+  "id": "s13",
+  "file": "s13.mp3",
+  "duration_ms": 403373,
+  "bytes": 9682486,
+  "kbps": 192
+ },
+ {
+  "id": "s14",
+  "file": "s14.mp3",
+  "duration_ms": 159648,
+  "bytes": 3833147,
+  "kbps": 192
+ },
+ {
+  "id": "s15",
+  "file": "s15.mp3",
+  "duration_ms": 259600,
+  "bytes": 6231815,
+  "kbps": 192
+ },
+ {
+  "id": "s16",
+  "file": "s16.mp3",
+  "duration_ms": 287600,
+  "bytes": 6903893,
+  "kbps": 192
+ },
+ {
+  "id": "s17",
+  "file": "s17.mp3",
+  "duration_ms": 195154,
+  "bytes": 4685157,
+  "kbps": 192
+ },
+ {
+  "id": "s18",
+  "file": "s18.mp3",
+  "duration_ms": 322218,
+  "bytes": 7734587,
+  "kbps": 192
+ },
+ {
+  "id": "s19",
+  "file": "s19.mp3",
+  "duration_ms": 267312,
+  "bytes": 6417389,
+  "kbps": 192
+ },
+ {
+  "id": "s20",
+  "file": "s20.mp3",
+  "duration_ms": 163613,
+  "bytes": 3928442,
+  "kbps": 192
+ }
+]
