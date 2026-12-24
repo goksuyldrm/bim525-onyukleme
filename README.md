@@ -26,7 +26,8 @@ bildirisinin kodu, yapılandırması ve ham ölçümleri.
 1. Ses dosyaları: `python3 audio/generate_audio.py --csv dataset_large.csv --n 20 --kbps 192 --out audio/out`
 2. AWS CloudShell'de: `bash cloud/deploy.sh` (bölge eu-north-1)
 3. Ölçüm: `client/bench.html` dosyasını Chrome'da açın; DevTools → Network'te önbelleği kapatıp ağ profilini seçin ve Başlat'a basın. Bitince CSV'yi indirin.
-4. Çözümleme: `python3 analysis/analyze.py data/*.csv && python3 analysis/make_nums.py data/*.csv`
+4. Çözümleme: `python3 analysis/analyze.py data/*.csv && python3 analysis/make_nums.py data/*.csv && python3 analysis/stats_extra.py data/*.csv`
+   (`stats_extra.py`: bootstrap %95 güven aralığı, Cliff δ, Holm düzeltmesi ve ECDF şekli)
 5. Temizlik: `bash cloud/cleanup.sh`
 
 Ham veride 795 deneme vardır; 640'ı geçerlidir. Geçersiz 155 deneme tarayıcı sekmesi arka plana geçtiği için düşmüş ve aynı koşullarda tekrarlanmıştır (`ok=false`, `error` sütunu).
